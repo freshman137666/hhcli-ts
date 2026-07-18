@@ -1,30 +1,8 @@
-# PaiCLI TypeScript
+# hhcli-ts
 
-PaiCLI TypeScript 是一个面向终端的 AI Agent CLI。它把 PaiCLI 的核心交互迁移到 Node.js / TypeScript 技术栈，提供命令行对话、工具调用、MCP Server、SDK 查询引擎、长期记忆和安全策略等能力。
+hhcli-ts 是一个面向终端的 AI Agent CLI。它把 PaiCLI 的核心交互迁移到 Node.js / TypeScript 技术栈，提供命令行对话、工具调用、MCP Server、SDK 查询引擎、长期记忆和安全策略等能力。
 
 当前版本是早期实现，适合继续迭代 Agent CLI、工具系统、MCP 集成和多 Agent 编排能力。
-
-## 实测截图
-
-键入 `pnpm paicli`，就可以看到运行结果了。
-
-![](https://cdn.paicoding.com/stutymore/qoder-desktop-release-20260628234804.png)
-
-整体还不错哈。
-
-键入 `联网搜一下沉默王二是谁啊？`，来看看整体的效果。
-
-![](https://cdn.paicoding.com/stutymore/qoder-desktop-release-20260628234944.png)
-
-tool use 可用，Web search 工具也可用。
-
-![](https://cdn.paicoding.com/stutymore/qoder-desktop-release-20260628235020.png)
-
-思考过程和最终的 response 也都正确。
-
-真不错，真不错。
-
-![](https://cdn.paicoding.com/stutymore/qoder-desktop-release-20260628235059.png)
 
 ## 特性
 
